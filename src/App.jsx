@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { image } from "./assets/assest";
 
 export default function JapaCounter() {
   const max = 108;
@@ -130,7 +131,7 @@ export default function JapaCounter() {
             }}
           >
             <img
-              src="/public/image.png"
+              src={image}
               alt="Lord Krishna with Flute"
               style={{
                 width: "90px",
